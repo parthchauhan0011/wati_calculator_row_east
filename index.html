@@ -841,7 +841,7 @@
 <li><span data-i18n="t069">Volume discounts above roughly a million messages a month aren't modelled. Also excluded: custom onboarding and setup, technical account management and professional services.</span> <a class="ao-link" data-i18n="onbLink" href="https://support.wati.io/en/articles/11462987-service-add-on-dedicated-onboarding" rel="noopener" target="_blank">Dedicated onboarding</a></li>
 <li data-i18n="t071">Exchange rates come from Frankfurter, falling back to Exchange Rate API. Both publish once a day, so the rate is a daily reference rate, not a dealing rate. Wati invoices in <b data-i18n-skip="1">USD</b>; your bank’s rate on the day will differ slightly.</li>
 </ol>
-<p class="buildstamp" id="buildStamp" data-i18n-skip>Build 2026-12-04 - 550b429</p>
+<p class="buildstamp" id="buildStamp" data-i18n-skip>Build 2026-12-04 - f23f548</p>
 </div>
 <div aria-hidden="true" class="mbar">
 <span class="l" data-i18n="t070">Estimated monthly<b id="mbPlan">Wati Pro</b></span>
@@ -1839,10 +1839,10 @@
         : F("hintSeatsNoGrowth", "Pro includes {0}, Business {1}.", p, b);
     if (state.agents > g && !gTop)
       return (p === b)
-        ? F("hintSeatsOver", "{0} users rules out Growth, which is capped at {1}.",
+        ? F("hintSeatsOver", "{0} users rule out Growth, which is capped at {1}.",
             state.agents, g)
         : F("hintSeatsOverSplit",
-            "{0} users rules out Growth, capped at {1}. Business includes {2}.",
+            "{0} users rule out Growth, capped at {1}. Business includes {2}.",
             state.agents, g, b);
     return (p === b)
       ? F("hintSeatsOk", "Growth covers up to {0}. Pro and Business include {1}.", g, p)
